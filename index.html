@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Assignment | Kirit Biswas</title>
+    <style>
+        /* General Reset & Typography */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.8; color: #333; background-color: #f8fafc; }
+
+        /* Navigation Bar */
+        nav { background: #0f172a; color: white; padding: 1.2rem 8%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        .logo { font-weight: bold; font-size: 1.4rem; color: #38bdf8; text-transform: uppercase; letter-spacing: 1px; }
+        .student-info { text-align: right; line-height: 1.2; border-left: 2px solid #38bdf8; padding-left: 15px; }
+
+        /* BEAUTIFUL GALACTIC HERO SECTION */
+        .hero { 
+            background: linear-gradient(rgba(15, 23, 42, 0.4), rgba(15, 23, 42, 0.4)), 
+                        url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1200&q=80'); 
+            background-size: cover; 
+            background-position: center; 
+            height: 65vh; 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            color: white; 
+            text-align: center; 
+            padding: 0 20px; 
+            border-bottom: 5px solid #38bdf8;
+        }
+
+        /* Glassmorphism effect for Header Text */
+        .hero-text-box {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(8px);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        .hero h1 { font-size: 4rem; margin-bottom: 15px; letter-spacing: -2px; color: #fff; text-shadow: 2px 2px 10px rgba(0,0,0,0.5); }
+        .hero p { font-size: 1.3rem; max-width: 800px; opacity: 1; font-weight: 400; color: #e2e8f0; }
+
+        /* Content Sections */
+        .container { max-width: 1100px; margin: 60px auto; padding: 0 20px; }
+        
+        .section { display: flex; align-items: center; gap: 60px; margin-bottom: 100px; background: white; padding: 50px; border-radius: 24px; box-shadow: 0 20px 40px rgba(0,0,0,0.03); border: 1px solid #e2e8f0; }
+        .section:nth-child(even) { flex-direction: row-reverse; }
+        
+        .text-content { flex: 1.2; }
+        .image-content { flex: 0.8; }
+        .image-content img { width: 100%; border-radius: 16px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        .image-content img:hover { transform: scale(1.05); box-shadow: 0 15px 35px rgba(0,0,0,0.2); }
+
+        h2 { color: #1e293b; margin-bottom: 25px; font-size: 2.4rem; letter-spacing: -1px; position: relative; }
+        h2::after { content: ''; display: block; width: 60px; height: 5px; background: #38bdf8; margin-top: 10px; border-radius: 2px; }
+        
+        p { margin-bottom: 20px; text-align: justify; font-size: 1.05rem; color: #475569; }
+        strong { color: #0f172a; }
+        
+        /* Footer */
+        footer { background: #0f172a; color: #94a3b8; text-align: center; padding: 50px 0; margin-top: 100px; }
+        footer strong { color: #f8fafc; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Digital Archive Project</div>
+        <div class="student-info">
+            <strong>Kirit Biswas</strong><br>
+            <small>Roll Number: 116</small>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-text-box">
+            <h1>Deciphering the Past</h1>
+            <p>A comprehensive exploration of the Voynich Manuscript through linguistics, botany, and the future of artificial intelligence.</p>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <div class="section">
+            <div class="text-content">
+                <h2>The Voynich Enigma</h2>
+                <p>The <strong>Voynich Manuscript</strong> is an illustrated codex hand-written in an unknown writing system. The vellum on which it is written has been carbon-dated to the early 15th century. Its history is a trail of mystery, passing through the hands of alchemy-obsessed emperors and rare book dealers.</p>
+                <p>It contains strange illustrations that suggest the book is a scientific or medicinal treatise. However, because no one can read the script, we can only infer its purpose from its visual contents.</p>
+            </div>
+            <div class="image-content">
+                <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=600&q=80" alt="Mysterious Book">
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="text-content">
+                <h2>The Botanical Mystery</h2>
+                <p>One of the most extensive sections of the book is devoted to <strong>herbalism</strong>. It features detailed drawings of over 100 plant species. The strange part? Modern botanists cannot definitively identify most of them. </p>
+                <p>Some plants appear to be "chimeras"—parts of different known plants stitched together in one drawing. This leads researchers to wonder if the book describes a hidden garden of medicinal herbs.</p>
+            </div>
+            <div class="image-content">
+                <img src="https://images.unsplash.com/photo-1533038590840-1cde6e668a91?auto=format&fit=crop&w=600&q=80" alt="Botanical Illustration">
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="text-content">
+                <h2>Linguistic Fingerprints</h2>
+                <p>If the manuscript were a hoax, we would expect the text to be random. However, through <strong>computational linguistics</strong>, we have discovered that the text follows <em>Zipf’s Law</em>. This means the word distribution is statistically identical to real languages.</p>
+                <p>This suggests the author wasn't just scribbling; they were communicating a message using a complex, perhaps even invented, grammatical structure.</p>
+            </div>
+            <div class="image-content">
+                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=600&q=80" alt="Digital Cryptography">
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="text-content">
+                <h2>Celestial Navigation</h2>
+                <p>The manuscript also contains a <strong>cosmological section</strong> with circular diagrams. Some of these represent the sun, the moon, and the stars, while others show zodiac symbols like Taurus and Sagittarius. </p>
+                <p>By analyzing the specific alignment of these stars and symbols, historians attempt to pinpoint the exact region in Europe where the author lived.</p>
+            </div>
+            <div class="image-content">
+                <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=600&q=80" alt="Night Sky Stars">
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="text-content">
+                <h2>The AI Frontier</h2>
+                <p>Today, the Voynich Manuscript is the ultimate test for <strong>Large Language Models (LLMs)</strong> and Neural Networks. AI can process millions of possible cipher combinations in seconds, looking for patterns that a human eye might miss.</p>
+                <p>As we apply these modern tools to ancient problems, we aren't just solving a historical mystery; we are perfecting the technology that secures our digital world today.</p>
+            </div>
+            <div class="image-content">
+                <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=600&q=80" alt="Artificial Intelligence Neural Network">
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 <strong>Kirit Biswas</strong> | Roll Number: 116</p>
+        <p>Submitted as a Web Technology Assignment</p>
+    </footer>
+
+</body>
+</html>
